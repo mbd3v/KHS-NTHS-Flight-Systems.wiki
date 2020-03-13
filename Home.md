@@ -1,0 +1,3 @@
+Welcome to the MAMDAU wiki!
+
+Will be updated later...
